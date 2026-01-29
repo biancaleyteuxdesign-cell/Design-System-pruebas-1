@@ -1,0 +1,223 @@
+[
+  {
+    "id": "VariableCollectionId:54:321",
+    "name": "Tamaños primitivos",
+    "modes": [
+      {
+        "name": "Base",
+        "modeId": "54:0"
+      },
+      {
+        "name": "Dark",
+        "modeId": "54:1"
+      },
+      {
+        "name": "Light",
+        "modeId": "54:2"
+      }
+    ],
+    "variables": [
+      {
+        "id": "VariableID:54:322",
+        "name": "Rosa base",
+        "type": "COLOR",
+        "values": {
+          "54:0": {
+            "r": 0.9144231081008911,
+            "g": 0.1468353569507599,
+            "b": 0.7609055638313293,
+            "a": 1
+          },
+          "54:1": {
+            "r": 0.688461422920227,
+            "g": 0.11584687978029251,
+            "b": 0.5739386081695557,
+            "a": 1
+          },
+          "54:2": {
+            "r": 0.9500000476837158,
+            "g": 0.4859616756439209,
+            "b": 0.8571925163269043,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:58:366",
+        "name": "pequeño",
+        "type": "FLOAT",
+        "values": {
+          "54:0": 16,
+          "54:1": 0,
+          "54:2": 0
+        }
+      },
+      {
+        "id": "VariableID:58:367",
+        "name": "Mediano",
+        "type": "FLOAT",
+        "values": {
+          "54:0": 24,
+          "54:1": 0,
+          "54:2": 0
+        }
+      },
+      {
+        "id": "VariableID:58:368",
+        "name": "Grande",
+        "type": "FLOAT",
+        "values": {
+          "54:0": 32,
+          "54:1": 0,
+          "54:2": 0
+        }
+      }
+    ]
+  },
+  {
+    "id": "VariableCollectionId:169:199",
+    "name": "_Primitive_Colors",
+    "modes": [
+      {
+        "name": "Mode 1",
+        "modeId": "169:3"
+      }
+    ],
+    "variables": [
+      {
+        "id": "VariableID:169:200",
+        "name": "Red/300",
+        "type": "COLOR",
+        "values": {
+          "169:3": {
+            "r": 1,
+            "g": 0.4846153259277344,
+            "b": 0.4846153259277344,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:169:210",
+        "name": "Red/400",
+        "type": "COLOR",
+        "values": {
+          "169:3": {
+            "r": 1,
+            "g": 0.014423076994717121,
+            "b": 0.014423076994717121,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:169:211",
+        "name": "Red/500",
+        "type": "COLOR",
+        "values": {
+          "169:3": {
+            "r": 0.857692301273346,
+            "g": 0.012370561249554157,
+            "b": 0.012370561249554157,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:169:215",
+        "name": "Yellow/300",
+        "type": "COLOR",
+        "values": {
+          "169:3": {
+            "r": 0.9981027841567993,
+            "g": 0.9601801037788391,
+            "b": 0.6730509400367737,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:169:216",
+        "name": "Yellow/400",
+        "type": "COLOR",
+        "values": {
+          "169:3": {
+            "r": 1,
+            "g": 0.800000011920929,
+            "b": 0.3019607961177826,
+            "a": 1
+          }
+        }
+      },
+      {
+        "id": "VariableID:169:217",
+        "name": "Yellow/500",
+        "type": "COLOR",
+        "values": {
+          "169:3": {
+            "r": 0.9770411849021912,
+            "g": 0.7014764547348022,
+            "b": 0.015266328118741512,
+            "a": 1
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "VariableCollectionId:170:361",
+    "name": "Semantic_Colors",
+    "modes": [
+      {
+        "name": "Mode 1",
+        "modeId": "170:0"
+      }
+    ],
+    "variables": [
+      {
+        "id": "VariableID:170:365",
+        "name": "Interactive/Background/Default",
+        "type": "COLOR",
+        "values": {
+          "170:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:169:210"
+          }
+        }
+      },
+      {
+        "id": "VariableID:170:378",
+        "name": "Interactive/Background/Disbled",
+        "type": "COLOR",
+        "values": {
+          "170:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:169:200"
+          }
+        }
+      },
+      {
+        "id": "VariableID:170:386",
+        "name": "Static/Background/Default",
+        "type": "COLOR",
+        "values": {
+          "170:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:169:216"
+          }
+        }
+      },
+      {
+        "id": "VariableID:170:387",
+        "name": "Static/Background/Disbled",
+        "type": "COLOR",
+        "values": {
+          "170:0": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:169:215"
+          }
+        }
+      }
+    ]
+  }
+]
